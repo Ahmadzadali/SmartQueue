@@ -46,7 +46,9 @@ Status keçidləri:
 
 ## Quraşdırma və İşə Salma
 
-1. Repository-ni klonlayın:
-   ```bash
-   git clone <repo-url>
-   cd SmartQueue
+### Docker ilə (Tövsiyə olunur)
+
+```bash
+git clone <repo-url>
+cd SmartQueue
+docker compose up --build
