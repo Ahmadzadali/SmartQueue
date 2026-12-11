@@ -23,7 +23,6 @@ public class QueueRepository : IQueueRepository
     public async Task<QueueItem?> GetByIdAsync(int id, CancellationToken cancellationToken = default)
     {
         return await _context.QueueItems
-            .AsNoTracking()
             .FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
     }
 
