@@ -49,6 +49,6 @@ Status keçidləri:
 ### Docker ilə (Tövsiyə olunur)
 
 ```bash
-git clone <repo-url>
+git clone <https://github.com/Ahmadzadali/SmartQueue>
 cd SmartQueue
 docker compose up --build
